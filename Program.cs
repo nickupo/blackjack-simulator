@@ -11,4 +11,7 @@ dealer.getCard(test.DrawCard());
 
 p1.printHand();
 dealer.printHand();
+
+Console.WriteLine(p1.HandTotal());
+Console.WriteLine(dealer.HandTotal());
  
